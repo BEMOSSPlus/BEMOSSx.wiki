@@ -38,7 +38,7 @@ Welcome to BEMOSSx installation. Please follow the following steps to run BEMOSS
 # Discovering Virtual NEST and Other cloud devices
 
 1. Log in to your BEMOSSx account and click on **Device Passwords Manager** from the **Discover/Manage** dropdown.
-2. Select **NEST** from the dropdown and give the same** username **and **password** that you used for **NEST account**. Click **Submit**
+2. Select **NEST** from the dropdown and give the same ** username ** and **password** that you used for **NEST account**. Click **Submit**
 3. Click **Discover New Device**s at top right and select **Google Nest**  and click **Discover selected Device** below.
 4. After finishing discovery go to **Devices** under **Discover/Manage**. You will find your NEST on the pending list. Set the dropdown to **approved** and click  **Save to HVAC controllers button** . This adds the Virtual NEST to BEMOSSx. Now you can control it.
 5. Click Home and click on the HVAC and change the NEST set points. You will see the change in your NEST account thermostat at [https://home.nest.com/](https://home.nest.com/) as well.
