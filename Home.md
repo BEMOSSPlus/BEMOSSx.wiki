@@ -19,10 +19,22 @@ Welcome to BEMOSSx installation. Please follow the following steps to run BEMOSS
  
 # Creating NEST Virtual Thermostat
 
-1. Go to [NEST website][(https://home.nest.com/)]((https://home.nest.com/)) and Sign up as a user. If you already have a NEST thermostat you can add your device here. Or you can add a virtual NEST by following way. 
+1. Go to [NEST account website](https://home.nest.com) and Sign up as a user. If you already have a NEST thermostat you can add your device here. Or you can add a virtual NEST by following way. 
 
 # Add a virtual NEST
 
-1. Log in to your NEST account at 
+1. Log in to your NEST account at [https://home.nest.com](https://home.nest.com) and keep logged in. Open another window in the browser and go to [https://developers.nest.com/](https://developers.nest.com/) . On the top right corner you will see sign up. Sign up as a developer. 
+
+2. Click on product details and fill up the required boxes. Below in the same page you will see **THERMOSTAT**. Expand the tab and click on the **EDIT** option of **THERMOSTAT READ/WRITE** . Write in some description. For example you can use this line-   NEST THERMOSTAT OPERATES ACCORDING TO BEMOSSX COMMAND    .  And then click **CREATE PRODUCT** command at below
+
+3. Open another window in the same browser and go to [NEST Chrome Extension](https://chrome.google.com/webstore/detail/nest-home-simulator/jmcapoebgeaabepohkchkldlfhchkega?hl=en-US) . Add this extension in your chrome.
+
+4. Now open this extension. You can do this by clicking the same link again [NEST Chrome Extension](https://chrome.google.com/webstore/detail/nest-home-simulator/jmcapoebgeaabepohkchkldlfhchkega/related?hl=en-US) and pressing **LAUNCH APP**
+
+5. It will ask for credentials. Give the username and password that you used for NEST account signup.
+
+6. You will see on the top right Thermostat. Click **ADD THERMOSTAT** and on the right side you will see a thermostat is being added. 
+
+7. Refresh the page at [NEST Account website](https://home.nest.com) and you will see your virtual thermostat.
 
 
