@@ -9,7 +9,7 @@ Welcome to BEMOSSx installation. Please follow the following steps to run BEMOSS
 3. Setup a Github account by going to [Github](https://github.com/). Remember the username and password used. It will be required when you download BEMOSSx repo.
 
 4. Clone BEMOSSx repo into your server/laptop/desktop by using the following command in your terminal
-`$ git clone -b master https://github.com/BEMControls/BEMOSSx.git`
+`$ git clone -b master https://github.com/BEMControls/BEMOSSx.git` . Provide your Github username and password to clone.
 
 5. Once you have the BEMOSSx folder downloaded use the instruction [BEMOSSx Installation](https://github.com/bemoss/BEMOSS3.5/wiki/Installing-BEMOSS-from-the-Wizard) to complete installation
 
