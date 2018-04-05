@@ -21,7 +21,7 @@ Welcome to BEMOSSx installation. Please follow the following steps to run BEMOSS
 
 1. Go to [NEST account website](https://home.nest.com) and Sign up as a user. If you already have a NEST thermostat you can add your device here. Or you can add a virtual NEST by following way. 
 
-<a href="url"><img src="https://github.com/BEMControls/BEMOSSx/blob/master/NEST.png" align="center" height="250" width="250" ></a>
+<a href="url"><img src="https://github.com/BEMControls/BEMOSSx/blob/master/NEST.png" align="middle" height="250" width="250" ></a>
 
 
 
