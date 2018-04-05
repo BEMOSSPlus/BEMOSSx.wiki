@@ -52,7 +52,7 @@ Welcome to BEMOSSx installation. Please follow the following steps to run BEMOSS
 3. After finishing discovery go to **Devices** under **Discover/Manage**. You will find your NEST on the pending list. Set the dropdown to **approved** and click  **Save to HVAC controllers button** . This adds the Virtual NEST to BEMOSSx. Now you can control it.
 
 
-
+![](https://github.com/BEMControls/BEMOSSx/blob/master/device%20bemoss%20inti.png)
 
 4. Click Home and click on the HVAC and change the NEST set points. You will see the change in your NEST account thermostat at [https://home.nest.com/](https://home.nest.com/) as well.
 
