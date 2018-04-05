@@ -20,6 +20,7 @@ Welcome to BEMOSSx installation. Please follow the following steps to run BEMOSS
 # Creating NEST Virtual Thermostat
 
 1. Go to [NEST account website](https://home.nest.com) and Sign up as a user. If you already have a NEST thermostat you can add your device here. Or you can add a virtual NEST by following way. 
+![NEST Account](https://ibb.co/ihaxRc)
 
 2. Log in to your NEST account at [https://home.nest.com](https://home.nest.com) and keep logged in. Open another window in the browser and go to [https://developers.nest.com/](https://developers.nest.com/) . On the top right corner you will see sign up. Sign up as a developer. 
 
