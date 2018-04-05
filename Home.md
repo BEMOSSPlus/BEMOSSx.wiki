@@ -21,10 +21,6 @@ Welcome to BEMOSSx installation. Please follow the following steps to run BEMOSS
 
 1. Go to [NEST account website](https://home.nest.com) and Sign up as a user. If you already have a NEST thermostat you can add your device here. Or you can add a virtual NEST by following way. 
 
-<a href="url"><img src="https://github.com/BEMControls/BEMOSSx/blob/master/NEST.png" align="middle" height="250" width="250" ></a>
-
-
-
 2. Log in to your NEST account at [https://home.nest.com](https://home.nest.com) and keep logged in. Open another window in the browser and go to [https://developers.nest.com/](https://developers.nest.com/) . On the top right corner you will see sign up. Sign up as a developer. 
 
 3. Click on **Product details** and fill up the required boxes. You can use your IP address as Support URL. Below in the same page you will see **THERMOSTAT**. Expand the tab and click on the **EDIT** option of **THERMOSTAT READ/WRITE** . Write in some description. For example you can use this line-   NEST THERMOSTAT OPERATES ACCORDING TO BEMOSSX COMMAND    .  And then click **CREATE PRODUCT** command at below
@@ -42,7 +38,12 @@ Welcome to BEMOSSx installation. Please follow the following steps to run BEMOSS
 # Discovering Virtual NEST and Other cloud devices
 
 1. Log in to your BEMOSSx account and click on **Device Passwords Manager** from the **Discover/Manage** dropdown.
-2. Select **NEST** from the dropdown and give the same **username** and **password** that you used for **NEST account**. Click **Submit**
+2. Select **NEST** from the dropdown and give the same **username** and **password** that you used for **NEST account**. Click **Submit**.
+<a href="url"><img src="https://github.com/BEMControls/BEMOSSx/blob/master/device%20auth.png" align="left" height="250" width="250" ></a>
 3. Click **Discover New Device**s at top right and select **Google Nest**  and click **Discover selected Device** below.
+<a href="url"><img src="https://github.com/BEMControls/BEMOSSx/blob/master/device%20discover.png" align="left" height="250" width="250" ></a>
+
 4. After finishing discovery go to **Devices** under **Discover/Manage**. You will find your NEST on the pending list. Set the dropdown to **approved** and click  **Save to HVAC controllers button** . This adds the Virtual NEST to BEMOSSx. Now you can control it.
+<a href="url"><img src="https://github.com/BEMControls/BEMOSSx/blob/master/device%20bemoss%20inti.png" align="left" height="250" width="250" ></a>
+
 5. Click Home and click on the HVAC and change the NEST set points. You will see the change in your NEST account thermostat at [https://home.nest.com/](https://home.nest.com/) as well.
