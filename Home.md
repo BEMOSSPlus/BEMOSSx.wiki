@@ -15,8 +15,8 @@ Welcome to BEMOSSx installation. Please follow the following steps to run BEMOSS
 
 6. Use the [Post Installation](https://github.com/bemoss/BEMOSS3.5/wiki/Post-Installation-Instruction) link to complete post installation. You can skip optional settings.
 
-7. Reboot and Run BEMOSSx.
- 
+7. Reboot and Run BEMOSSx. If you are having issue while installing or while logging in after installing please check the [Troubleshoot](https://github.com/BEMControls/BEMOSSx/wiki/Troubleshoot) page
+  
 # Creating NEST Virtual Thermostat
 
 1. Go to [NEST account website](https://home.nest.com) and Sign up as a user. You will see no devices there. If you already have a NEST thermostat you can add your device here. Or you can add a virtual NEST by following way. 
