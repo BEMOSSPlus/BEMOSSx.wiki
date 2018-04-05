@@ -22,10 +22,18 @@ Welcome to BEMOSSx installation. Please follow the following steps to run BEMOSS
 1. Go to [NEST account website](https://home.nest.com) and Sign up as a user. If you already have a NEST thermostat you can add your device here. Or you can add a virtual NEST by following way. 
 ![](https://github.com/BEMControls/BEMOSSx/blob/master/NEST.png)
 
-2. Log in to your NEST account at [https://home.nest.com](https://home.nest.com) and keep logged in. Open another window in the browser and go to [https://developers.nest.com/](https://developers.nest.com/) . On the top right corner you will see sign up. Sign up as a developer. 
+2. Log in to your NEST account at [https://home.nest.com](https://home.nest.com) and keep logged in. Open another window in the browser and go to [https://developers.nest.com/](https://developers.nest.com/) . On the top right corner you will see sign up. Sign up as a developer. Use the same username and password that you used for account creation if asked.
 ![](https://github.com/BEMControls/BEMOSSx/blob/master/developernest.png)
 
-3. Click on **Product details** and fill up the required boxes. You can use your IP address as Support URL. Below in the same page you will see **THERMOSTAT**. Expand the tab and click on the **EDIT** option of **THERMOSTAT READ/WRITE** . Write in some description. For example you can use this line-   NEST THERMOSTAT OPERATES ACCORDING TO BEMOSSX COMMAND    .  And then click **CREATE PRODUCT** command at below
+3. Complete the 5 steps to create developer account. Click on **Create new OAuth Client** and fill up the required details. **You can use your IP address as Support URI.**
+
+![](https://github.com/BEMControls/BEMOSSx/blob/master/OAUTHCLIENT.png)
+
+
+4. Below in the same page you will see **THERMOSTAT**. Expand the tab and click on the **Check in box** option of **THERMOSTAT READ/WRITE** . A pop box like the image will appear Write in some description. For example you can use this line-   NEST THERMOSTAT OPERATES ACCORDING TO BEMOSSX COMMAND    .  And then click **CREATE PRODUCT** command at below
+![](https://github.com/BEMControls/BEMOSSx/blob/master/oauth%20details.png)
+![](https://github.com/BEMControls/BEMOSSx/blob/master/pop%20up%20thermo.png)
+
 
 4. Open another window in the same browser and go to [NEST Chrome Extension](https://chrome.google.com/webstore/detail/nest-home-simulator/jmcapoebgeaabepohkchkldlfhchkega?hl=en-US) . Add this extension in your chrome.
 
