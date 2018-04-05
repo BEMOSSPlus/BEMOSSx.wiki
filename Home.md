@@ -33,18 +33,22 @@ Welcome to BEMOSSx installation. Please follow the following steps to run BEMOSS
 4. fill up the required details. **You can use your IP address as Support URI.**
 ![](https://github.com/BEMControls/BEMOSSx/blob/master/oauth%20details.png)
 
-5. Below in the same page you will see **THERMOSTAT**. Expand the tab and click on the **Check in box** option of **THERMOSTAT READ/WRITE** . A pop box like the image will appear Write in some description. For example you can use this line-   NEST THERMOSTAT OPERATES ACCORDING TO BEMOSSX COMMAND    .  And then click **CREATE PRODUCT** command at below
+5. Below in the same page you will see **THERMOSTAT**.
+![](https://github.com/BEMControls/BEMOSSx/blob/master/thermostat.png)
+
+6. Expand the tab and click on the **Check in box** option of **THERMOSTAT READ/WRITE** . A pop box like the image will appear Write in some description. For example you can use this line-   NEST THERMOSTAT OPERATES ACCORDING TO BEMOSSX COMMAND    .  And then click **CREATE PRODUCT** command at below
+
 
 ![](https://github.com/BEMControls/BEMOSSx/blob/master/pop%20up%20thermo.png)
 
 
-4. Open another window in the same browser and go to [NEST Chrome Extension](https://chrome.google.com/webstore/detail/nest-home-simulator/jmcapoebgeaabepohkchkldlfhchkega?hl=en-US) . Add this extension in your chrome.
+7. Open another window in the same browser and go to [NEST Chrome Extension](https://chrome.google.com/webstore/detail/nest-home-simulator/jmcapoebgeaabepohkchkldlfhchkega?hl=en-US) . Add this extension in your chrome.
 
-5. Now open this extension. You can do this by clicking the same link again [NEST Chrome Extension](https://chrome.google.com/webstore/detail/nest-home-simulator/jmcapoebgeaabepohkchkldlfhchkega/related?hl=en-US) and pressing **LAUNCH APP**
+8. Now open this extension. You can do this by clicking the same link again [NEST Chrome Extension](https://chrome.google.com/webstore/detail/nest-home-simulator/jmcapoebgeaabepohkchkldlfhchkega/related?hl=en-US) and pressing **LAUNCH APP**
 
-6. It will ask for credentials. Give the username and password that you used for NEST account signup.
+9. It will ask for credentials. Give the username and password that you used for NEST account signup.
 
-7. You will see on the top right Thermostat. Click **ADD THERMOSTAT** and on the right side you will see a thermostat is being added. 
+10. You will see on the top right Thermostat. Click **ADD THERMOSTAT** and on the right side you will see a thermostat is being added. 
 
 8. Refresh the page at [NEST Account website](https://home.nest.com) and you will see your virtual thermostat.
 
