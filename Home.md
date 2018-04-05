@@ -23,6 +23,7 @@ Welcome to BEMOSSx installation. Please follow the following steps to run BEMOSS
 ![](https://github.com/BEMControls/BEMOSSx/blob/master/NEST.png)
 
 2. Log in to your NEST account at [https://home.nest.com](https://home.nest.com) and keep logged in. Open another window in the browser and go to [https://developers.nest.com/](https://developers.nest.com/) . On the top right corner you will see sign up. Sign up as a developer. 
+![](https://github.com/BEMControls/BEMOSSx/blob/master/developernest.png)
 
 3. Click on **Product details** and fill up the required boxes. You can use your IP address as Support URL. Below in the same page you will see **THERMOSTAT**. Expand the tab and click on the **EDIT** option of **THERMOSTAT READ/WRITE** . Write in some description. For example you can use this line-   NEST THERMOSTAT OPERATES ACCORDING TO BEMOSSX COMMAND    .  And then click **CREATE PRODUCT** command at below
 
