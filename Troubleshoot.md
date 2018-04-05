@@ -1,3 +1,10 @@
+# Installation issues
+
+## Problem Downloading Package:
+If you are having problem downloading packages while installation please check the following.
+
+1. Check your Ubuntu version. Write command `lsb_release -a`   in terminal. It will give you the release version. BEMOSSx needs versoion 16.04 or higher to operate. If it is lower than that; reinstall 16.04 using the instruction given at [Home](https://github.com/BEMControls/BEMOSSx/wiki)
+
 # Log In issues
 
 ## IP Address changing
@@ -19,7 +26,3 @@ host   all      all       127.0.0.1/32          md5
 host      all      all        192.168.1.16/32       md5
 
 
-## Problem Downloading Package:
-If you are having problem downloading packages while installation please check the following.
-
-1. Check your Ubuntu version. Write command `lsb_release -a`   in terminal. It will give you the release version. BEMOSSx needs versoion 16.04 or higher to operate. If it is lower than that; reinstall 16.04 using the instruction given at [Home](https://github.com/BEMControls/BEMOSSx/wiki)
