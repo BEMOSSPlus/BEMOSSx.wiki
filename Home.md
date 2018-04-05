@@ -19,7 +19,7 @@ Welcome to BEMOSSx installation. Please follow the following steps to run BEMOSS
  
 # Creating NEST Virtual Thermostat
 
-1. Go to [NEST account website](https://home.nest.com) and Sign up as a user. If you already have a NEST thermostat you can add your device here. Or you can add a virtual NEST by following way. 
+1. Go to [NEST account website](https://home.nest.com) and Sign up as a user. You will see no devices there. If you already have a NEST thermostat you can add your device here. Or you can add a virtual NEST by following way. 
 ![](https://github.com/BEMControls/BEMOSSx/blob/master/NEST.png)
 
 2. Log in to your NEST account at [https://home.nest.com](https://home.nest.com) and keep logged in. Open another window in the browser and go to [https://developers.nest.com/](https://developers.nest.com/) . On the top right corner you will see sign up. Sign up as a developer. Use the same username and password that you used for account creation if asked.
@@ -36,7 +36,7 @@ Welcome to BEMOSSx installation. Please follow the following steps to run BEMOSS
 5. Below in the same page you will see **THERMOSTAT**.
 ![](https://github.com/BEMControls/BEMOSSx/blob/master/thermostat.png)
 
-6. Expand the tab and click on the **Check in box** option of **THERMOSTAT READ/WRITE** . A pop box like the image will appear Write in some description. For example you can use this line-   NEST THERMOSTAT OPERATES ACCORDING TO BEMOSSX COMMAND    .  And then click **CREATE PRODUCT** command at below
+6. Expand the tab and click on the **Check in box** option of **THERMOSTAT READ/WRITE** . A pop box like the image will appear Write in some description. For example you can use this line in the description-   NEST THERMOSTAT OPERATES ACCORDING TO BEMOSSX COMMAND    .  And then click **CREATE PRODUCT** command at below
 
 
 ![](https://github.com/BEMControls/BEMOSSx/blob/master/pop%20up%20thermo.png)
@@ -46,11 +46,22 @@ Welcome to BEMOSSx installation. Please follow the following steps to run BEMOSS
 
 8. Now open this extension. You can do this by clicking the same link again [NEST Chrome Extension](https://chrome.google.com/webstore/detail/nest-home-simulator/jmcapoebgeaabepohkchkldlfhchkega/related?hl=en-US) and pressing **LAUNCH APP**
 
+![](https://github.com/BEMControls/BEMOSSx/blob/master/chromeexten.png)
+
 9. It will ask for credentials. Give the username and password that you used for NEST account signup.
 
-10. You will see on the top right Thermostat. Click **ADD THERMOSTAT** and on the right side you will see a thermostat is being added. 
+![](https://github.com/BEMControls/BEMOSSx/blob/master/chromeauth.png)
 
-8. Refresh the page at [NEST Account website](https://home.nest.com) and you will see your virtual thermostat.
+10. You will see on the top right Thermostat. Click **ADD THERMOSTAT** once and on the left side you will see a thermostat is being added. 
+![](https://github.com/BEMControls/BEMOSSx/blob/master/chrome%20add%20thermo.png)
+
+
+12. On the right side thermostat will be added. Multiple thermostat can be added.
+
+![](https://github.com/BEMControls/BEMOSSx/blob/master/chrome%20thermo%20added.png)
+
+11. Refresh the page at [NEST Account website](https://home.nest.com) and you will see your virtual thermostat.
+![](https://github.com/BEMControls/BEMOSSx/blob/master/FILLUPNEST.png)
 
 # Discovering Virtual NEST and Other cloud devices
 
