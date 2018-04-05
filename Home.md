@@ -6,7 +6,7 @@ Welcome to BEMOSSx installation. Please follow the following steps to run BEMOSS
 
 2. Update the ubuntu system by typing `$ sudo apt-get update` in the terminal. Then install git by typing `$ sudo apt-get install git` in terminal. Now you can clone BEMOSSx repo.
 
-3. Setup a Github account by going to [Github](https://github.com/). Remember the username and password used. It will be required when you download BEMOSSx repo.
+3. Setup a Github account by going to [Github](https://github.com/). Remember the username and password used. It will be required when you download BEMOSSx repo. (If you are reading this at github, you probably already have created a github account, so you can skip this step). 
 
 4. Clone BEMOSSx repo into your server/laptop/desktop by using the following command in your terminal
 `$ git clone -b master https://github.com/BEMControls/BEMOSSx.git` . Provide your Github username and password to clone.
