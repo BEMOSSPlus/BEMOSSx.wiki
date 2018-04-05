@@ -58,11 +58,11 @@ Welcome to BEMOSSx installation. Please follow the following steps to run BEMOSS
 ![](https://github.com/BEMControls/BEMOSSx/blob/master/Web_Server/static/images/chrome%20add%20thermo.png)
 
 
-12. On the right side thermostat will be added. Multiple thermostat can be added.
+11. On the right side thermostat will be added. Multiple thermostat can be added.
 
 ![](https://github.com/BEMControls/BEMOSSx/blob/master/Web_Server/static/images/chrome%20thermo%20added.png)
 
-11. Refresh the page at [NEST Account website](https://home.nest.com) and you will see your virtual thermostat.
+12. Refresh the page at [NEST Account website](https://home.nest.com) and you will see your virtual thermostat.
 ![](https://github.com/BEMControls/BEMOSSx/blob/master/Web_Server/static/images/FILLUPNEST.png)
 
 # Discovering Virtual NEST and Other cloud devices
@@ -82,7 +82,7 @@ Welcome to BEMOSSx installation. Please follow the following steps to run BEMOSS
 3. After finishing discovery go to **Devices** under **Discover/Manage**. You will find your NEST on the pending list. Set the dropdown to **approved** and click  **Save to HVAC controllers button** . This adds the Virtual NEST to BEMOSSx. Now you can control it.
 
 
-![](https://github.com/BEMControls/BEMOSSx/blob/masterhttps://github.com/BEMControls/BEMOSSx/blob/master/Web_Server/static/images/device%20bemoss%20inti.png)
+![](https://github.com/BEMControls/BEMOSSx/blob/master/Web_Server/static/images/device%20bemoss%20inti.png)
 
 4. Click Home and click on the HVAC and change the NEST set points. You will see the change in your NEST account thermostat at [https://home.nest.com/](https://home.nest.com/) as well.
 
