@@ -25,4 +25,8 @@ host   all      all       127.0.0.1/32          md5
 
 host      all      all        192.168.1.16/32       md5
 
+# Finding Device issues
 
+1. If you can not find your local devices; check the network setting in **ORACLE VM**. Change the setting of **Attached to** to **Bridged Adapter** and select your package name and save
+
+![](https://github.com/BEMControls/BEMOSSx/blob/master/Web_Server/static/images/af.png)
