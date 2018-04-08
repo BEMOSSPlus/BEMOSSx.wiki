@@ -31,4 +31,6 @@ host      all      all        192.168.1.16/32       md5
 
 ![](https://github.com/BEMControls/BEMOSSx/blob/master/Web_Server/static/images/af.png)
 
-2. If your page is getting stuck at finding device; please restart BEMOSSx server.
+2. If your page is getting stuck at finding device; please write down the following command `./reinitialize.sh` at BEMOSSx folder. And give username  **admin**    and other requirements as asked. This will reset your database. Restart Ubuntu and restart BEMOSSx
+![](https://github.com/BEMControls/BEMOSSx/blob/master/Web_Server/static/images/1.png)
+![](https://github.com/BEMControls/BEMOSSx/blob/master/Web_Server/static/images/2.png)
